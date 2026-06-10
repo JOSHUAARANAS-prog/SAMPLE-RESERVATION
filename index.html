@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFPCOC Reservation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>AFPCOC Reservation System</h1>
+
+<form id="bookingForm">
+<input type="text" placeholder="Full Name" required>
+<input type="text" placeholder="Office" required>
+<input type="tel" placeholder="Contact Number" required>
+<input type="email" placeholder="Email Address" required>
+<input type="text" placeholder="Event Name" required>
+
+<label>Event Date</label>
+<input type="date" id="eventDate" required>
+
+<label>Start Time</label>
+<input type="time" required>
+
+<label>End Time</label>
+<input type="time" required>
+
+<select id="venue" required>
+<option value="">Select Venue</option>
+<option data-cap="400">Tejeros Hall</option>
+<option data-cap="200">Dimalupig A</option>
+<option data-cap="100">Dimalupig B</option>
+<option data-cap="40">Aguinaldo</option>
+<option data-cap="40">Ricarte</option>
+<option data-cap="10">Bonifacio</option>
+<option data-cap="20">VIP / Closed Mess</option>
+<option data-cap="25">KTV Room</option>
+</select>
+
+<input type="number" id="pax" placeholder="Number of Guests (PAX)" required>
+
+<button type="submit">Submit Reservation</button>
+</form>
+
+<div id="result"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
